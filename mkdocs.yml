@@ -19,7 +19,11 @@ nav:
   - Home: index.md
   - Our Team: team.md
   - Publications: publications.md
-  - Systems on Chip (SoCs): socs/index.md
+  - Systems on Chip (SoCs):
+      - socs/index.md
+      - METASAT: socs/metasat.md
+      - SELENE: socs/selene.md
+      - SafeTSoC: socs/safetsoc.md
   - Hardware IPs: ips/index.md
   - Software & Tools: software/index.md
 

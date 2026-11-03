@@ -41,13 +41,20 @@
    - Created a structured CSV dataset [`docs/team.csv`](docs/team.csv) containing all 28 team member names, categories, titles, emails, and ORCID URLs.
    - Rendered [`docs/team.md`](docs/team.md) from the CSV data, displaying a small ORCID logo icon with direct link next to each member's name.
 
+8. **Systems on Chip (SoCs) Pages Setup (`docs/socs/`)**
+   - Created dedicated pages for **METASAT** ([`docs/socs/metasat.md`](docs/socs/metasat.md)), **SELENE** ([`docs/socs/selene.md`](docs/socs/selene.md)), and **SafeTSoC** ([`docs/socs/safetsoc.md`](docs/socs/safetsoc.md)) with concise architecture descriptions and public repository links.
+   - Updated [`docs/socs/index.md`](docs/socs/index.md) with a bullet list linking directly to each SoC platform page.
+   - Configured nested navigation in [`mkdocs.yml`](mkdocs.yml).
+
 ---
 
 ## 📌 Pending Tasks
 
-1. **Systems on Chip (SoCs) Content (`docs/socs/index.md`)**
-   - Add detailed specs, architecture diagrams, and documentation for space-grade MPSoCs (METASAT platform, De-RISC platform).
-   - Document Fault-Tolerant Multi-Core Architectures & Safety-Critical Acceleration Platforms.
+1. **Hardware IPs Integration in SoCs**
+   - Link the hardware IPs developed (SafeSU, SafeTI, SafeDE, SafeDM, SafeLS, SAURIA) with their specific integrations in each SoC platform (METASAT, SELENE, SafeTSoC).
+
+2. **Advanced Architecture Specifications & Diagrams**
+   - Add detailed specs and architecture block diagrams for space-grade MPSoCs and safety-critical acceleration platforms.
 
 
 
