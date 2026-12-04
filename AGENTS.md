@@ -46,20 +46,21 @@
    - Updated [`docs/socs/index.md`](docs/socs/index.md) with a bullet list linking directly to each SoC platform page.
    - Configured nested navigation in [`mkdocs.yml`](mkdocs.yml).
 
+9. **SPARROW Hardware IP Documentation (`docs/ips.csv` & `docs/ips/index.md`)**
+   - Added **SPARROW** AI SIMD vector accelerator documentation, specifications, public repository links (`metasat-public/metasat-hardware` and `metasat-public/sparrow-tutorial`), and DOIs (`10.23919/DATE54114.2022.9774730`, `10.1145/3577949.3577968`) to [`docs/ips.csv`](docs/ips.csv).
+   - Regenerated [`docs/ips/index.md`](docs/ips/index.md) via [`scripts/generate_ips.py`](scripts/generate_ips.py) with automatic BibTeX entries.
+
 ---
 
 ## 📌 Pending Tasks
 
 1. **Hardware IPs Integration in SoCs**
-   - Link the hardware IPs developed (SafeSU, SafeTI, SafeDE, SafeDM, SafeLS, SAURIA) with their specific integrations in each SoC platform (METASAT, SELENE, SafeTSoC).
+   - Link the hardware IPs developed (SafeSU, SafeTI, SafeDE, SafeDM, SafeLS, SAURIA, SPARROW) with their specific integrations in each SoC platform (METASAT, SELENE, SafeTSoC).
 
-2. **Add Missing Hardware IPs: SPARROW IP**
-   - Add documentation, specifications, and public references for the **SPARROW** AI vector accelerator IP in [`docs/ips/index.md`](docs/ips/index.md) and dataset [`docs/ips.csv`](docs/ips.csv).
-
-3. **Document Vortex GPGPU Integration into NOEL-V**
+2. **Document Vortex GPGPU Integration into NOEL-V**
    - Detail the architectural integration of the open-source **Vortex** RISC-V GPGPU into Frontgrade Gaisler's NOEL-V core ecosystem within the MPSoC platforms (e.g., METASAT).
 
-4. **Advanced Architecture Specifications & Diagrams**
+3. **Advanced Architecture Specifications & Diagrams**
    - Add detailed specs and architecture block diagrams for space-grade MPSoCs and safety-critical acceleration platforms.
 
 

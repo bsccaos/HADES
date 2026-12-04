@@ -32,7 +32,7 @@ md_lines = [
     "",
     "---",
     "",
-    "## 🛡️ Featured Hardware IP Cores",
+    "## 🛡️ Featured Hardware IPs",
     ""
 ]
 

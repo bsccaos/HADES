@@ -4,9 +4,29 @@ The HADES research group develops a suite of open-source Register Transfer Level
 
 ---
 
-## 🛡️ Featured Hardware IP Cores
+## 🛡️ Featured Hardware IPs
 
-### 1. SafeSU – Safe Statistics Unit
+### 1. SPARROW – Low-Cost SIMD AI Vector Accelerator
+**SPARROW** is a low-cost, hardware/software co-designed SIMD microarchitecture extension tailored for AI and vector operations in space processors. Initially targeting LEON3/SPARCv8 and later NOEL-V RISC-V cores, SPARROW has been integrated into Frontgrade Gaisler's commercial [GR765](https://www.gaisler.com/products/gr765) radiation-hardened octa-core space processor (supporting selectable LEON5FT and NOEL-V cores) as well as the [METASAT](https://gitlab.bsc.es/metasat-public/metasat-hardware) SoC platform. By reusing the processor's existing integer register file instead of a dedicated vector register file and providing masking and swizzling via a special control register, SPARROW accelerates onboard AI workloads such as Failure Detection, Isolation, and Recovery (FDIR), alongside compiler and QEMU simulation support in the [SPARROW Tutorial](https://gitlab.bsc.es/metasat-public/sparrow-tutorial).
+
+- **DOI / Publications**: [10.23919/DATE54114.2022.9774730](https://doi.org/10.23919/DATE54114.2022.9774730) | [10.1145/3577949.3577968](https://doi.org/10.1145/3577949.3577968)
+- **Repository**: [metasat-public/metasat-hardware](https://gitlab.bsc.es/metasat-public/metasat-hardware)
+
+??? info "📥 Export Citation (BibTeX)"
+
+    **DATE 2022**: [Download .bib File](https://api.crossref.org/works/10.23919/DATE54114.2022.9774730/transform/application/x-bibtex)
+    ```bibtex
+    @inproceedings{Bonet_2022, title={SPARROW: A Low-Cost Hardware/Software Co-designed SIMD Microarchitecture for AI Operations in Space Processors}, url={http://dx.doi.org/10.23919/DATE54114.2022.9774730}, DOI={10.23919/date54114.2022.9774730}, booktitle={2022 Design, Automation &amp; Test in Europe Conference &amp; Exhibition (DATE)}, publisher={IEEE}, author={Bonet, Marc Sole and Kosmidis, Leonidas}, year={2022}, month=Mar, pages={1139–1142} }
+    ```
+
+    **ACM SIGAda Ada Letters 2022**: [Download .bib File](https://api.crossref.org/works/10.1145/3577949.3577968/transform/application/x-bibtex)
+    ```bibtex
+    @article{Sol__2022, title={Compiler Support for an AI-oriented SIMD Extension of a Space Processor}, volume={42}, ISSN={1094-3641}, url={http://dx.doi.org/10.1145/3577949.3577968}, DOI={10.1145/3577949.3577968}, number={1}, journal={ACM SIGAda Ada Letters}, publisher={Association for Computing Machinery (ACM)}, author={Solé, Marc and Kosmidis, Leonidas}, year={2022}, month=Dec, pages={95–99} }
+    ```
+
+---
+
+### 2. SafeSU – Safe Statistics Unit
 The **Safe Statistics Unit (SafeSU)** is an RTL IP core that implements advanced mechanisms for multicore timing interference verification, validation, and monitoring. SafeSU has been integrated and validated in commercial space-grade RISC-V and SPARCv8 MPSoCs.
 
 - **DOI / Publications**: [10.1109/ETS50041.2021.9465444](https://doi.org/10.1109/ETS50041.2021.9465444) | [10.23919/DATE54114.2022.9774515](https://doi.org/10.23919/DATE54114.2022.9774515)
@@ -26,7 +46,7 @@ The **Safe Statistics Unit (SafeSU)** is an RTL IP core that implements advanced
 
 ---
 
-### 2. SafeTI – Safe Traffic Injector
+### 3. SafeTI – Safe Traffic Injector
 The **Safe Traffic Injector (SafeTI)** unit acts as an AHB Master IP connected to the main AMBA bus. Controlled via APB registers, SafeTI performs a controlled set of bus transactions to AHB Slave RAM memory based on data descriptors configured at startup. It allows researchers to generate controlled bus traffic and measure multicore interference alongside processing cores and monitoring units.
 
 - **DOI / Publications**: [10.1109/IOLTS52814.2021.9486689](https://doi.org/10.1109/IOLTS52814.2021.9486689)
@@ -41,7 +61,7 @@ The **Safe Traffic Injector (SafeTI)** unit acts as an AHB Master IP connected t
 
 ---
 
-### 3. SafeDE – Safe Diversity Enforcer
+### 4. SafeDE – Safe Diversity Enforcer
 The **Safe Diversity Enforcer (SafeDE)** hardware module provides light-lockstep support using a non-intrusive and flexible hardware core. It preserves time staggering across cores running redundant threads, bringing enforced temporal diversity to avoid common cause failures (CCFs) in safety-critical systems.
 
 - **DOI / Publications**: [10.1109/TDMR.2022.3156799](https://doi.org/10.1109/TDMR.2022.3156799) | [10.1109/IOLTS52814.2021.9486715](https://doi.org/10.1109/IOLTS52814.2021.9486715)
@@ -61,7 +81,7 @@ The **Safe Diversity Enforcer (SafeDE)** hardware module provides light-lockstep
 
 ---
 
-### 4. SafeDM – Safe Diversity Measurer
+### 5. SafeDM – Safe Diversity Measurer
 The **Safe Diversity Measurer (SafeDM)** is a dedicated hardware module that continuously monitors runtime execution diversity between two redundant processors executing redundant tasks.
 
 - **DOI / Publications**: [10.23919/DATE54114.2022.9774540](https://doi.org/10.23919/DATE54114.2022.9774540)
@@ -76,7 +96,7 @@ The **Safe Diversity Measurer (SafeDM)** is a dedicated hardware module that con
 
 ---
 
-### 5. SafeLS – Safe Lockstep Core
+### 6. SafeLS – Safe Lockstep Core
 The **Safe Lockstep (SafeLS)** unit is an open-source RISC-V lockstep core based on Frontgrade Gaisler AB's NOEL-V core tailored for the space domain. SafeLS has been integrated into the FPGA-synthesizable [SELENE SoC](https://gitlab.com/selene-riscv-platform/selene-hardware) platform, successfully assessed against space, automotive, and railway safety standards.
 
 - **DOI / Publications**: [10.1109/IOLTS59296.2023.10224867](https://doi.org/10.1109/IOLTS59296.2023.10224867)
@@ -91,7 +111,7 @@ The **Safe Lockstep (SafeLS)** unit is an open-source RISC-V lockstep core based
 
 ---
 
-### 6. SAURIA – DRAC Automotive Accelerator
+### 7. SAURIA – DRAC Automotive Accelerator
 **SAURIA** is a Convolutional Neural Network (CNN) hardware accelerator module based on a 2D systolic array architecture with on-chip convolutional mapping, written in SystemVerilog. Developed as part of the DRAC project, it targets a 22 nm ASIC implementation for automotive deep learning workloads.
 
 - **DOI / Publications**: [10.1109/TVLSI.2023.3286122](https://doi.org/10.1109/TVLSI.2023.3286122)
